@@ -1,0 +1,166 @@
+:root{
+    --main-color:#F54900;
+    --secondary-color:#FFFBEA;
+}
+
+
+/****start the navbar*/
+.navbar-collapse {
+    justify-content: end
+}
+.navbar-nav{
+    align-items: center;
+}
+a img{
+    border: 2px solid #FFB86A;
+}
+.nav-link:focus,.nav-link:hover{
+    color: var(--main-color);
+}
+.navbar{
+    background-color: #FFFFFF;
+    box-shadow: 1px 1px 2px 2px #5c5b5b70;
+}
+.nav-text {
+  display: none;
+  margin-left: 8px;
+}
+@media (max-width: 991px) {
+  .navbar-nav {
+    padding-left: 30px;
+    align-items: flex-start;
+    text-align: left;
+  }
+  .nav-text {
+    display: inline;
+  }
+}
+/****end the navbar*/
+
+
+/********start the main section left side**********************/
+
+#main .scrolBox{
+    overflow-y: auto;
+    overflow-x: hidden;
+    height: 700px;
+}
+
+#main{
+    background-color: var(--secondary-color);
+}
+
+.recepeImg{
+    height: 700px;
+  background-image: url('/image/food-image/grilled-salmon.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.informationDetails{
+    bottom: 20px;
+    width: 90%;
+    left: 5%;
+    background-color: #F7F7F3;
+}
+.border-start {
+    --bs-border-width: 4px;
+}
+
+/*********end the main section left side****************/
+
+
+
+
+
+/*********start the main section right side*******/
+
+
+.badge{
+    font-weight: 500;
+}
+.saving a {
+    color: var(--main-color);
+    text-decoration: none;
+}
+.saving a svg{
+    background-color: var(--secondary-color);
+
+}
+
+
+.saving a svg:hover {
+  background-color: #FFD6A7;
+}
+
+
+#main .nav-underline .nav-link.active{
+    color: var(--main-color);
+    border-bottom-color:var(--main-color)
+}
+#main .nav{
+   --bs-link-color: #5e5e5e;
+}
+
+ .truncate {
+    min-width: 0;
+    max-width: 150px;
+  white-space: nowrap;
+  overflow: hidden;  
+  text-overflow: ellipsis;  
+ } 
+ .scrolling{
+     overflow-y: auto;
+    overflow-x: hidden;
+    height: 400px;
+ }
+ #ingerdients{
+    background-color: var(--secondary-color);
+ }
+ #ingerdients svg{
+    background-color: #FF6900;
+    width: 15px;
+    height: 15px;
+ }
+  #instruction svg{
+    background-color: #FF6900;
+    font-size: smaller;
+    padding: 20px;
+    
+ }
+ #chief-tip svg{
+    color:#E17100 ;
+ }
+ .border-start{
+    --bs-border-color:#E17100
+ }
+
+ .tab-content::before {
+    content: '';               
+    display: block;            
+    width: 100%;              
+    height: .025rem;              
+    background-color: #ccc;    
+    margin-top: 10px;          
+}
+ .tab-content::after {
+    content: '';               
+    display: block;            
+    width: 100%;              
+    height: .025rem;              
+    background-color: #ccc;    
+    margin-top: 50px;  
+    margin-bottom: 30px;        
+}
+
+
+.btn {
+    background: linear-gradient(to right, #ff4d00, #ae3603);
+    transition: transform .5s;
+}
+.btn:hover{
+    background: linear-gradient(to right, #ff4d00, #ae3603);
+    transform: scale(1.1);
+}
+/*********end the main section right side*******/
+
